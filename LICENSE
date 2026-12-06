@@ -1,0 +1,350 @@
+# SYNCHOLE PROPRIETARY SOURCE-AVAILABLE LICENSE
+## Plutonium Quick Launcher
+### Version 1.0 — December 5, 2026
+
+Copyright © 2026 SyncHole. All Rights Reserved.
+
+---
+
+## 1. DEFINITIONS
+
+For the purposes of this agreement:
+
+**1.1. Software**  
+"Software" refers to Plutonium Quick Launcher, including its source code, scripts, batch files, PowerShell files, configuration files, documentation, original assets, icons, installation procedures, launcher components, and associated materials distributed by SyncHole.
+
+**1.2. Copyright Holder**  
+"Copyright Holder" refers to SyncHole and any person or entity legally holding the applicable copyright or licensing rights to the Software.
+
+**1.3. User**  
+"User" refers to any individual or organization accessing, downloading, installing, executing, or otherwise using the Software.
+
+**1.4. Modified Version**  
+"Modified Version" refers to any alteration, adaptation, translation, modification, derivative work, or other version of the Software that incorporates or is derived from any portion of the original Software.
+
+**1.5. Redistribution**  
+"Redistribution" refers to publishing, distributing, sharing, uploading, transmitting, selling, sublicensing, or otherwise making the Software or a Modified Version available to another person or entity.
+
+**1.6. Anti-Piracy Mechanisms**  
+"Anti-Piracy Mechanisms" refers to the Software's installation-validation, Steam installation detection, ownership-related checks, integrity checks, and associated protective functionality intended to discourage or prevent unauthorized use of game installations.
+
+**1.7. Authorized Distribution**  
+"Authorized Distribution" refers to distribution expressly permitted in writing by the Copyright Holder.
+
+---
+
+## 2. LICENSE GRANT
+
+Subject to compliance with all provisions of this agreement, the Copyright Holder grants the User a limited, personal, non-exclusive, non-transferable, non-sublicensable, revocable license to:
+
+a. Download the original Software.
+
+b. Install and execute the Software for personal, non-commercial purposes.
+
+c. Inspect the publicly available source code.
+
+d. Make private modifications for personal use, subject to Section 4.
+
+e. Retain personal backup copies of the original Software.
+
+This license does not transfer ownership of the Software or any associated intellectual property rights.
+
+All rights not expressly granted are reserved.
+
+---
+
+## 3. RESTRICTIONS ON REDISTRIBUTION
+
+Without prior written permission from the Copyright Holder, the User may not:
+
+a. Publish or distribute Modified Versions of the Software.
+
+b. Publish or maintain publicly accessible forks containing the Software or substantial portions of its source code.
+
+c. Redistribute modified, repackaged, or recompiled versions of the Software.
+
+d. Upload modified versions to GitHub, GitLab, Bitbucket, or other source-code hosting or distribution platforms.
+
+e. Distribute the Software through alternative download sites, mirrors, file-sharing services, or package repositories.
+
+f. Sell, sublicense, rent, lease, or commercially exploit the Software or derivative works.
+
+g. Incorporate substantial portions of the Software into another publicly distributed project without written authorization.
+
+h. Distribute the Software under another license or claim that the Software is available under an unrestricted open-source license.
+
+i. Remove or alter copyright notices, license notices, or author attribution.
+
+These restrictions apply to redistribution and do not prohibit modifications that are otherwise permitted under Section 4.
+
+---
+
+## 4. PRIVATE MODIFICATIONS
+
+Users may modify their own local copies of the Software for personal, private use.
+
+However:
+
+a. Private modifications do not grant permission to redistribute modified copies.
+
+b. Private modifications do not grant ownership of the original Software.
+
+c. Users may not represent modified copies as official releases.
+
+d. Users may not use private modifications as authorization to distribute derivative versions.
+
+e. Users remain responsible for complying with applicable third-party software licenses.
+
+The Copyright Holder does not claim that this agreement can prevent technically possible private modifications.
+
+---
+
+## 5. ANTI-PIRACY AND INSTALLATION VALIDATION
+
+The Software incorporates installation-validation and anti-piracy functionality as part of its intended operation.
+
+These mechanisms are considered important components of the Software.
+
+Without prior written permission from the Copyright Holder, Users may not distribute, publish, sublicense, or otherwise make available Modified Versions that:
+
+a. Remove installation-validation functionality.
+
+b. Disable Steam installation detection.
+
+c. Remove or weaken ownership-related checks.
+
+d. Circumvent or intentionally bypass implemented anti-piracy protections.
+
+e. Modify validation procedures specifically to facilitate unauthorized use of game installations.
+
+f. Present a modified version with removed protections as an official or authorized SyncHole release.
+
+g. Distribute instructions, patches, or replacement components specifically intended to remove these protections from a redistributed version of the Software.
+
+Nothing in this section represents a guarantee that local installation checks provide authoritative proof of game ownership.
+
+The Copyright Holder reserves the right to modify, improve, replace, or extend the Software's anti-piracy and installation-validation mechanisms.
+
+---
+
+## 6. PROJECT IDENTITY AND ATTRIBUTION
+
+The names "Plutonium Quick Launcher" and "SyncHole", along with associated original branding, project identity, and original artwork, may not be used to misrepresent unauthorized derivatives as official releases.
+
+Users may not:
+
+a. Claim authorship of the original Software.
+
+b. Remove or obscure existing author credits.
+
+c. Impersonate the Copyright Holder.
+
+d. Present unauthorized derivatives as official SyncHole releases.
+
+e. Use project branding in a manner that falsely suggests endorsement, affiliation, or authorization.
+
+This section does not grant ownership of third-party names, trademarks, or branding.
+
+---
+
+## 7. COMMERCIAL USE
+
+Commercial use requires prior written authorization from the Copyright Holder.
+
+Without such authorization, Users may not:
+
+a. Sell copies of the Software.
+
+b. Charge for access to the Software.
+
+c. Bundle the Software into paid products.
+
+d. Offer modified versions as commercial services.
+
+e. Monetize redistribution of the Software or its derivatives.
+
+f. Use the Software as a paid component of another product or service.
+
+---
+
+## 8. THIRD-PARTY SOFTWARE AND INTELLECTUAL PROPERTY
+
+The Software may interact with or reference third-party products and services, including but not limited to:
+
+- Plutonium.
+- Steam.
+- Microsoft Windows.
+- Windows PowerShell.
+- Third-party game installations.
+- Third-party icons, assets, and libraries.
+
+This license applies exclusively to original material owned by SyncHole.
+
+Nothing in this agreement:
+
+a. Grants ownership of third-party intellectual property.
+
+b. Modifies the licensing terms of third-party software.
+
+c. Grants permission to use third-party trademarks beyond applicable permissions.
+
+d. Overrides the terms of Steam, Plutonium, Microsoft, or other applicable third-party agreements.
+
+Users are independently responsible for complying with the applicable terms governing third-party products and services.
+
+---
+
+## 9. COPYRIGHT AND OWNERSHIP
+
+The Software and its original components remain the intellectual property of their respective copyright holders.
+
+No ownership rights are transferred through downloading, accessing, installing, or using the Software.
+
+All original copyright notices must remain intact in authorized copies and distributions.
+
+The Copyright Holder reserves all rights not expressly granted under this agreement.
+
+---
+
+## 10. TERMINATION
+
+This license remains effective until terminated.
+
+The license may terminate automatically if a User materially violates its terms.
+
+Upon termination:
+
+a. The User must cease activities authorized solely by this license.
+
+b. The User must cease unauthorized redistribution.
+
+c. The User must cease representing unauthorized derivatives as official Software.
+
+d. The Copyright Holder may pursue remedies available under applicable law.
+
+Termination does not automatically invalidate rights independently granted by third-party licensors.
+
+---
+
+## 11. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER DISCLAIMS ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO:
+
+a. MERCHANTABILITY.
+
+b. FITNESS FOR A PARTICULAR PURPOSE.
+
+c. NON-INFRINGEMENT.
+
+d. RELIABILITY OR AVAILABILITY.
+
+e. COMPATIBILITY WITH THIRD-PARTY SOFTWARE.
+
+f. ERROR-FREE OR UNINTERRUPTED OPERATION.
+
+The Copyright Holder does not guarantee that the Software will work with every game installation, Windows configuration, Steam installation, or Plutonium release.
+
+---
+
+## 12. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+This includes, without limitation:
+
+a. Data loss.
+
+b. Software incompatibility.
+
+c. System failures.
+
+d. Loss of access to third-party services.
+
+e. Issues arising from third-party software updates.
+
+Nothing in this agreement excludes liability that cannot legally be excluded under applicable law.
+
+---
+
+## 13. INDEMNIFICATION
+
+To the extent permitted by applicable law, Users are responsible for claims arising from their unlawful use or unauthorized redistribution of the Software.
+
+Nothing in this section requires Users to indemnify the Copyright Holder for the Copyright Holder's own unlawful conduct.
+
+---
+
+## 14. MODIFICATIONS TO THIS LICENSE
+
+The Copyright Holder may publish updated versions of this license.
+
+Updated terms apply to future distributions only where appropriately incorporated into the applicable license grant.
+
+Previously granted rights are governed by the license version under which they were granted, subject to applicable law and any valid termination provisions.
+
+---
+
+## 15. PERMISSIONS AND EXCEPTIONS
+
+Requests for permission to:
+
+- Redistribute the Software.
+- Publish a fork.
+- Create an authorized derivative.
+- Modify or replace anti-piracy mechanisms in an authorized distribution.
+- Incorporate the Software into another project.
+- Use the Software commercially.
+
+Must be submitted to and expressly approved in writing by the Copyright Holder.
+
+Silence, failure to respond, or the public availability of source code does not constitute permission.
+
+---
+
+## 16. SEVERABILITY
+
+If any provision of this agreement is found invalid, unlawful, or unenforceable, that provision shall be limited or removed to the minimum extent necessary.
+
+All remaining provisions shall continue to apply to the extent permitted by applicable law.
+
+---
+
+## 17. ENTIRE AGREEMENT
+
+This license constitutes the agreement governing the use of the original Software, subject to applicable third-party licenses and any separate written agreements.
+
+It supersedes prior informal statements concerning permissions granted by this license.
+
+---
+
+## 18. GOVERNING LAW
+
+This agreement shall be interpreted under applicable copyright law and other applicable laws.
+
+Any governing-law or jurisdictional provisions should be completed by the Copyright Holder with appropriate legal advice before publication.
+
+---
+
+# COPYRIGHT NOTICE
+
+**Project:** Plutonium Quick Launcher
+
+**Author:** SyncHole
+
+**Copyright:** © 2026 SyncHole. All Rights Reserved.
+
+**License:** SyncHole Proprietary Source-Available License v1.0
+
+**Permission:** Personal, non-commercial use under the terms of this license.
+
+**Redistribution:** Prohibited without prior written authorization.
+
+**Modified Distribution:** Prohibited without prior written authorization.
+
+**Anti-Piracy Removal in Distributed Versions:** Not authorized without prior written permission.
+
+---
+
+END OF LICENSE
